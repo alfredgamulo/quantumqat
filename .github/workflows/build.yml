@@ -40,7 +40,7 @@ jobs:
       # It reads recipes/recipe.yml, builds the image, signs it with cosign
       # (SIGNING_SECRET), and pushes to ghcr.io/<owner>/quantumqat.
       - name: Build Custom Image
-        uses: blue-build/github-action@141f3f31c0f717d697be0bde0ae1660400ffd8e7  # v1.14.2
+        uses: blue-build/github-action@3a328f18d881fbaeacabc338776775a6c12057a8  # v1.15.1
         with:
           recipe: recipe.yml
           # Only push+sign on non-PR events. The action defaults to push=true
